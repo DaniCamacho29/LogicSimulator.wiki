@@ -8,7 +8,7 @@
 7. Yo como cliente quiero que se pueda guardar los circuitos diseñados.
 8. Yo como cliente quiero que haya un botón de simular el circuito.
 
-### Features
+# Features
 
 ### Interfaz Gráfica(GUI)
 1-4-5-8
