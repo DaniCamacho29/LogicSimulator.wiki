@@ -8,16 +8,16 @@
 7. Yo como cliente quiero que se pueda guardar los circuitos diseñados.
 8. Yo como cliente quiero que haya un botón de simular el circuito.
 
-## Features
+### Features
 
-## Interfaz Gráfica(GUI)
+### Interfaz Gráfica(GUI)
 1-4-5-8
 
-## Manejo de Compuertas Lógicas
+### Manejo de Compuertas Lógicas
 2-3
 
-## Guardado de Circuitos(DATOS)
+### Guardado de Circuitos(DATOS)
 7
 
-## Calculo de Resultados(TABLA DE VERDAD)
+### Calculo de Resultados(TABLA DE VERDAD)
 6
