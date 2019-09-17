@@ -1,4 +1,4 @@
-B) # Historias de Usuario
+# Historias de Usuario
 1. Yo como cliente quiero ser capaz de manipular una interfaz gráfica (GUI).
 2. Yo como cliente quiero elegir compuertas lógicas y añadirlas a un ambiente de trabajo.
 3. Yo como cliente deseo conectar la salida de alguna compuerta lógica con la entrada de otra compuerta.
